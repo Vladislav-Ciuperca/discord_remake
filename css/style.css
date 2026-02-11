@@ -1,0 +1,281 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+}
+
+/***************************** hedaer *****************************/
+#header {
+    background: #255ee9;
+    height: 8vh;
+    display: flex;
+    justify-content: center;
+    color: white;
+}
+
+#header * {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+.header_lat {
+    width: 30vw;
+}
+
+.header_lat img {
+    width: 95px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+}
+
+button:hover {
+    cursor: pointer;
+}
+
+.header_lat button {
+    /* border: 2px dashed red; */
+    color: black;
+    font-size: 15px;
+}
+
+.header_mid {
+    /* border: 2px dashed red; */
+    width: 40vw;
+    justify-content: space-around;
+    gap: 2rem;
+    font-weight: 400;
+}
+
+
+
+/***************************** jumbo *****************************/
+#jumbo {
+    background-image: url(../img/jumbo.png);
+    background-size: cover;
+    height: 60vh;
+    color: white;
+    /* border: 2px dashed red; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#jumbo h1 {
+    font-size: 50px;
+    font-weight: 500;
+}
+
+#jumbo div {
+    width: 38%;
+    padding: 10px 0;
+    font-weight: 400;
+    font-size: 18.5px;
+    line-height: 35px;
+    text-align: center;
+
+}
+
+#jumbo h1,
+#jumbo div {
+    /* border: 2px dashed green; */
+    display: inline;
+}
+
+#button_cont {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+#button_cont * {
+    font-size: 16px;
+}
+
+.btn_black {
+    background: #23272a;
+    color: aliceblue;
+}
+
+/***************************** PAGES *****************************/
+
+#pages {
+    display: flex;
+    flex-direction: column;
+}
+
+.page_cont {
+    height: 60vh;
+    /* border: 2px dashed green; */
+    display: flex;
+    padding: 50px 0;
+    justify-content: center;
+}
+
+.image,
+.caption {
+    /* border: 2px dashed blue; */
+    width: 40%;
+}
+
+.image {
+    display: flex;
+    justify-content: end;
+}
+
+.image img {
+    width: 70%;
+    height: 80%;
+    /* border: 2px dashed red; */
+
+}
+
+.caption h1 {
+    font-size: 55px;
+    /* border: 2px dashed red; */
+    padding: 30px 100px 0;
+
+}
+
+.caption div {
+    font-size: 23px;
+    /* border: 2px dashed red; */
+    padding: 10px 50px 0 100px;
+
+}
+
+.reverse {
+    justify-content: start;
+}
+
+.grey {
+    background: #e5e5e5;
+}
+
+.wave {
+    width: 100vw;
+}
+
+.rev {
+    transform: rotate(180deg);
+}
+
+.last {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.last img {
+    /* border: 2px dashed red; */
+    width: 75vw;
+}
+
+.last h1 {
+    /* border: 2px dashed green; */
+    font-size: 55px;
+}
+
+.last div {
+    /* border: 2px dashed blue; */
+    font-size: 21px;
+    width: 75vw;
+    text-align: center;
+}
+
+#cta_txt {
+    font-size: 30px;
+    font-weight: 600;
+    padding: 30px 0;
+    background-image: url(../img/stars.svg);
+    background-size: 30;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.last button {
+    background: #7289da;
+    color: white;
+    font-size: 16px;
+    margin-bottom: 80px;
+}
+
+/***************************** PRE FOOTER *****************************/
+
+#pre_footer {
+    background: #535353;
+    display: flex;
+    justify-content: center;
+    padding: 30px 0;
+}
+
+#pre_footer>div {
+    /* border: 2px dashed red; */
+}
+
+#pre_footer .left {
+    width: 25%;
+    color: #6b84d7;
+    text-align: center;
+}
+
+#pre_footer .right {
+    width: 55%;
+    display: flex;
+}
+
+.row {
+    width: 25%;
+    /* border: 2px dashed green; */
+    min-height: 100px;
+}
+
+.row .title {
+    font-weight: 500;
+    color: #6b84d7;
+    padding-bottom: 20px;
+}
+
+.links {
+    color: white;
+    line-height: 40px;
+    font-weight: 500;
+}
+
+/***************************** FOOTER *****************************/
+
+#footer {
+    background: #535353;
+    display: flex;
+    justify-content: center;
+    padding-bottom: 30px;
+}
+
+#footer_cont {
+    /* border: 2px dashed red; */
+    width: 80%;
+}
+
+
+hr{
+    margin: 30px 0;
+}
+
+#cont{
+    display: flex;
+    justify-content: space-between;
+}
+
+#footer button{
+    background-color: #6b84d7;
+    color: white;
+    font-size: 16px;
+}
